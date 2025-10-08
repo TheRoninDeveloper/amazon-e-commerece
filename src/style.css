@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@layer base {
+    body {
+        @apply font-[Roboto,Arial,sans-serif];
+
+
+    }
+}
+
+
+
+
+.grid-title {
+    font-family: "Roboto", sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    line-height: 1.2;
+}
+.card-title {
+    height: 100%;
+    position: relative;
+    margin-bottom: 0;
+    margin-top: 0;
+    overflow: hidden;
+    padding-top: 20px;
+    max-width: none;
+    width: 80%;
+
+}
+.single-image {
+    height: 310px;
+    width: 100%;
+    object-fit: cover;
+    max-width: none;
+    position: relative;
+    top: 3%;
+}
+.small-image {
+    height: 116px;
+    width: 100%;
+    object-fit: cover;
+}
+
+/* global.css */
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+.scrollbar-hide {
+    -ms-overflow-style: none; /* IE & Edge */
+    scrollbar-width: none; /* Firefox */
+}
+.scroller{
+    width: 78%;
+    left: 11%;
+}
+h2{
+    font-family: "Roboto", sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    line-height: 1.2;
+
+}
+.product{
+    height: 230px;
+    object-fit: cover;
+    width: 100%;
+
+}
+
+/* For Chrome, Edge, Safari */
+.carousel-scroll::-webkit-scrollbar {
+    height: 4px;                /* super thin */
+}
+
+.carousel-scroll::-webkit-scrollbar-track {
+    background: #f3f4f6;         /* Tailwind gray-100 */
+    border-radius: 9999px;       /* rounded */
+}
+
+.carousel-scroll::-webkit-scrollbar-thumb {
+    background: #9ca3af;         /* Tailwind gray-400 */
+    border-radius: 9999px;
+    /* pill shape */
+}
+
+.carousel-scroll::-webkit-scrollbar-thumb:hover {
+    background: #6b7280;         /* Tailwind gray-500 */
+}
+
+/* For Firefox */
+.carousel-scroll {
+    scrollbar-width: thin;                   /* makes it thin */
+    scrollbar-color: #9ca3af #f3f4f6;        /* thumb + track */
+}
+.boxer {
+    width: 80%;
+}
+
+.search{
+width: 80%;
+top: 12%;
+height: 45px;
+
+}
+.img{
+top:12%;
+}
+
+.navigation{
+height: 60px;
+
+}
+.dash{
+    width: 70%;
+
+
+}
+.cbox{
+    left: 14%;
+
+
+
+
+}
